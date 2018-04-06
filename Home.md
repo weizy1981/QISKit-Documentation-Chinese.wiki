@@ -27,16 +27,17 @@ Quantum Information Software Kit (QISKit，量子信息软件工具箱), 是方�
 
 # Python模块
 Main Modules
-`<table>
+<table>
 <tr>
-<td></td>
-<td></td>
+<td>qiskit.QuantumProgram</td>
+<td>Quantum Program Class.</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
+<td>qiskit.QuantumCircuit</td>
+<td>Quantum circuit.</td>
 </tr>
-</table>`
+</table>
+
 Module Index
 
 # 开发者
