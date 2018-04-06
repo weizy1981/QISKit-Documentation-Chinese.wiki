@@ -1,0 +1,33 @@
+# QISKit Documentation目录
+Quantum Information Software Kit (QISKit，量子信息软件工具箱), 是方便使用OpenQASM和IBM Q experience (QX)进行编程的Python SDK.
+
+# 目录
+
+    安装和配置说明
+        安装
+        安装给予Jupyter的教程
+        FAQ
+    入门
+        量子芯片
+        项目结构
+    QISKit概要
+        设计思想
+        项目概要
+    开发指南
+        编程接口
+        内部模块
+        日志
+        测试
+    SDK指南
+        子模块
+        类
+        异常
+    发布历史
+        QISKit SDK 0.4.0
+
+# Python模块
+Main Modules
+qiskit.QuantumProgram 	Quantum Program Class.
+qiskit.QuantumCircuit 	Quantum circuit.
+
+Module Index
