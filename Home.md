@@ -3,7 +3,7 @@ Quantum Information Software Kit (QISKit，量子信息软件工具箱), 是方�
 
 # 目录
 
-    安装和配置说明
+    [安装和配置说明](https://github.com/weizy1981/QISKit-Documentation-Chinese/wiki/%E5%AE%89%E8%A3%85%E5%92%8C%E9%85%8D%E7%BD%AE%E8%AF%B4%E6%98%8E)
         安装
         安装给予Jupyter的教程
         FAQ
