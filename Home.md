@@ -27,7 +27,22 @@ Quantum Information Software Kit (QISKit，量子信息软件工具箱), 是方�
 
 # Python模块
 Main Modules
-qiskit.QuantumProgram 	Quantum Program Class.
-qiskit.QuantumCircuit 	Quantum circuit.
-
+`<table>
+<tr>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</table>`
 Module Index
+
+# 开发者
+Jim Challenger, Andrew Cross, Ismael Faro, Jay Gambetta, Juan Gomez, Paco Martin, Antonio Mezzacapo, Jesus Perez, and John Smolin, Erick Winston, Chris Wood.
+
+新的开发者参与后会更新这个列表。
+
+# 译者
+
